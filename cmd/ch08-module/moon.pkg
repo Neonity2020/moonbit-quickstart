@@ -1,0 +1,5 @@
+import {
+  "tutorial/moonbit-quickstart/lib/calc",
+}
+
+pkgtype(kind: "executable")
